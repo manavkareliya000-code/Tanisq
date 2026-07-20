@@ -1,0 +1,328 @@
+/*=========================================
+        GOOGLE FONT
+=========================================*/
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+/*=========================================
+        RESET
+=========================================*/
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background: #fff;
+}
+
+/*=========================================
+        CATEGORY SECTION
+=========================================*/
+
+.categories-section {
+
+    padding: 80px 0;
+
+}
+
+.categories-section .container-fluid {
+
+    padding: 0 35px;
+
+}
+
+/*=========================================
+        TITLE
+=========================================*/
+
+.categories-title {
+
+    text-align: center;
+
+    margin-bottom: 55px;
+
+}
+
+.categories-title h2 {
+
+    font-family: "Fraunces", serif;
+    font-weight: 400;
+    font-size: 50px;
+    line-height: 48px;
+    letter-spacing: -2%;
+    text-align: center;
+    color: #000;
+    margin-bottom: 1px;
+
+}
+
+.categories-title p {
+
+    font-size: 28px;
+
+    color: #666;
+
+    font-family: "Fraunces", serif;
+
+}
+
+
+
+/*=========================================
+        CARD
+=========================================*/
+
+.category-card {
+
+    text-decoration: none;
+
+    display: block;
+
+}
+
+.category-image {
+
+    overflow: hidden;
+
+    border-radius: 12px;
+
+    background: #f8f8f8;
+
+    box-shadow: 0 3px 10px rgba(0, 0, 0, .06);
+
+}
+
+.category-image img {
+
+    width: 100%;
+
+    height: 320px;
+
+    object-fit: cover;
+
+    display: block;
+
+    transition: .45s;
+
+}
+
+.category-card:hover img {
+
+    transform: scale(1.05);
+
+}
+
+.category-card h3 {
+
+    margin-top: 18px;
+
+    text-align: center;
+
+    color: #111;
+
+    font-size: 22px;
+
+    font-family: "Fraunces", serif;
+
+    font-weight: 400;
+
+    letter-spacing: 1px;
+
+}
+
+/*=========================================
+        VIEW ALL
+=========================================*/
+
+.view-all-box {
+
+    height: 480px;
+
+    border: 1px solid #ddd;
+
+    border-radius: 12px;
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+
+    justify-content: center;
+
+    background: #fff;
+
+}
+
+.view-all-box span {
+
+    font-size: 72px;
+
+    color: #7d2d33;
+
+    font-family: Georgia, serif;
+
+}
+
+.view-all-box p {
+
+    margin-top: 12px;
+
+    font-size: 20px;
+
+    color: #444;
+
+    text-align: center;
+
+    line-height: 1.5;
+
+    padding: 0 20px;
+
+}
+
+/*=========================================
+        HOVER
+=========================================*/
+
+.category-card:hover h3 {
+
+    color: #7d2d33;
+
+}
+
+/*=========================
+Desktop
+==========================*/
+
+.category-image img,
+.view-all-box {
+    height: auto;
+}
+
+/*=========================
+1200px
+==========================*/
+
+@media(max-width:1200px) {
+
+    .category-image img,
+    .view-all-box {
+        height: auto;
+    }
+
+    .categories-title h2 {
+        font-size: 52px;
+    }
+
+    .categories-title p {
+        font-size: 24px;
+    }
+
+}
+
+/*=========================
+992px
+==========================*/
+
+@media(max-width:992px) {
+
+    .categories-section {
+        padding: 55px 0;
+    }
+
+    .categories-section .container-fluid {
+        padding: 0 18px;
+    }
+
+    .categories-title h2 {
+        font-size: 42px;
+    }
+
+    .categories-title p {
+        font-size: 20px;
+    }
+
+    .category-image img,
+    .view-all-box {
+        height: auto;
+    }
+
+    .category-card h3 {
+        font-size: 18px;
+    }
+
+}
+
+/*=========================
+768px
+==========================*/
+@media (max-width:767px) {
+
+    #categorySlider .carousel-item {
+        padding: 0 4px;
+    }
+
+    #categorySlider .category-image img {
+        height: 170px;
+    }
+
+    #categorySlider .category-card h3 {
+        font-size: 14px;
+        margin-top: 8px;
+    }
+
+    #categorySlider .carousel-indicators {
+        margin-bottom: 0;
+    }
+
+    #categorySlider .carousel-indicators button {
+        width: 6px;
+        height: 6px;
+        border: none;
+        border-radius: 20px;
+        background: #d8c4c4;
+        opacity: 1;
+        margin: 0 4px;
+    }
+
+    #categorySlider .carousel-indicators .active {
+        background: #7d2d33;
+    }
+
+}
+
+/*=========================
+480px
+==========================*/
+
+@media(max-width:480px) {
+
+    .category-image img,
+    .view-all-box {
+        height: auto;
+    }
+
+    .category-card h3 {
+        font-size: 13px;
+    }
+
+    .categories-title h2 {
+        font-size: 26px;
+    }
+
+    .categories-title p {
+        font-size: 14px;
+    }
+
+    .view-all-box span {
+        font-size: 30px;
+    }
+
+    .view-all-box p {
+        font-size: 12px;
+    }
+
+}

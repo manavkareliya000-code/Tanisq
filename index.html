@@ -1,0 +1,940 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Jewellery Website</title>
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+
+    <!-- Swiper CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+
+    <!-- CSS -->
+    <!-- <link rel="stylesheet" href="assets/css/style.css"> -->
+    <link rel="stylesheet" href="assets/css/navbar.css">
+    <link rel="stylesheet" href="assets/css/hero.css">
+    <link rel="stylesheet" href="assets/css/collection.css">
+    <link rel="stylesheet" href="assets/css/category.css">
+    <link rel="stylesheet" href="assets/css/trending.css">
+    <link rel="stylesheet" href="assets/css/tanishq-world.css">
+    <link rel="stylesheet" href="assets/css/new-arrivals.css">
+    <link rel="stylesheet" href="assets/css/responsive.css">
+
+</head>
+
+<body>
+
+    <!-- ================= NAVBAR ================= -->
+
+    <header class="header-area ">
+
+        <!-- Top Header -->
+        <div class="container-fluid1 px-lg-3">
+
+            <div class="top-header d-flex align-items-center justify-content-between">
+
+                <!-- Mobile Menu Button -->
+                <div class="mobile-left">
+
+                    <button class="mobile-menu-btn" id="mobileMenuBtn">
+
+                        <i class="bi bi-list"></i>
+
+                    </button>
+
+                    <div class="logo">
+
+                        <picture>
+
+                            <!-- Mobile Logo -->
+                            <source media="(max-width: 991px)" srcset="../assets/images/logo/mobile-logo.png">
+
+                            <!-- Desktop Logo -->
+                            <img src="../assets/images/logo/logo.png" alt="Logo">
+
+                        </picture>
+
+                    </div>
+                </div>
+
+
+                <!-- Search -->
+
+                <div class="search-box" id="searchBox">
+
+                    <div class="search-wrapper">
+
+                        <i class="bi bi-search"></i>
+
+                        <input type="text" placeholder="Search Jewellery">
+
+                        <div class="search-icons">
+
+                            <i class="bi bi-camera"></i>
+
+                            <i class="bi bi-mic"></i>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Icons -->
+
+                <div class="header-icons" id="headerIcons">
+
+                    <!-- Desktop Only -->
+                    <a href="#" class="desktop-only">
+                        <i class="bi bi-gem"></i>
+                    </a>
+
+                    <a href="#">
+                        <i class="bi bi-shop"></i>
+                    </a>
+
+                    <a href="#">
+                        <i class="bi bi-heart"></i>
+                    </a>
+
+                    <!-- Desktop Only -->
+                    <a href="#" class="desktop-only">
+                        <i class="bi bi-person"></i>
+                    </a>
+
+                    <a href="#" class="cart">
+
+                        <i class="bi bi-bag"></i>
+
+                        <span>0</span>
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </header>
+
+    <!-- Bottom Menu -->
+
+    <div class="menu-bar ">
+
+        <div class="container-fluid px-lg-4 shadow-sm">
+
+            <ul>
+
+                <li><a href="#"><img src="../assets/images/navbar icon/all-jewellery-l1.svg" class="icons"> All
+                        Jewellery</a></li>
+
+                <li><a href="#"><img src="../assets/images/navbar icon/gold-l1.svg" class="icons"> Gold</a></li>
+
+                <li><a href="#"><img src="../assets/images/navbar icon/diamond-l1.svg" class="icons"> Diamond</a>
+                </li>
+
+                <li><a href="#"><img src="../assets/images/navbar icon/earrings-l1.svg" class="icons"> Earrings</a>
+                </li>
+
+                <li><a href="#"><img src="../assets/images/navbar icon/rings-l1.svg" class="icons"> Rings</a></li>
+
+                <li><a href="#"><img src="../assets/images/navbar icon/dailywear-l1.svg" class="icons"> Daily
+                        Wear</a></li>
+
+                <li><a href="#"><img src="../assets/images/navbar icon/gemstone resized.jpg" class="icons">
+                        Gemstone</a></li>
+
+                <li><a href="#"><img src="../assets/images/navbar icon/wedding-l1.svg" class="icons"> Wedding</a>
+                </li>
+
+                <li><a href="#"><img src="../assets/images/navbar icon/gifting-l1.svg" class="icons"> Gifting</a>
+                </li>
+
+                <li><a href="#"><img src="../assets/images/navbar icon/tanishq-logo-more-updated.svg"></i> More</a>
+                </li>
+
+            </ul>
+
+        </div>
+
+    </div>
+
+
+
+    <div class="mobile-sidebar" id="mobileSidebar">
+
+        <div class="sidebar-top">
+
+            <img src="../assets/images/logo/logo.png" alt="">
+
+            <button id="closeSidebar">
+
+                <i class="bi bi-x-lg"></i>
+
+            </button>
+
+        </div>
+
+        <ul>
+
+            <li><a href="#"><img src="../assets/images/navbar icon/all-jewellery-l1.svg" class="icons"> All
+                    Jewellery</a></li>
+
+            <li><a href="#"><img src="../assets/images/navbar icon/gold-l1.svg" class="icons"> Gold</a></li>
+
+            <li><a href="#"><img src="../assets/images/navbar icon/diamond-l1.svg" class="icons"> Diamond</a>
+            </li>
+
+            <li><a href="#"><img src="../assets/images/navbar icon/earrings-l1.svg" class="icons"> Earrings</a>
+            </li>
+
+            <li><a href="#"><img src="../assets/images/navbar icon/rings-l1.svg" class="icons"> Rings</a></li>
+
+            <li><a href="#"><img src="../assets/images/navbar icon/dailywear-l1.svg" class="icons"> Daily
+                    Wear</a></li>
+
+            <li><a href="#"><img src="../assets/images/navbar icon/gemstone resized.jpg" class="icons">
+                    Gemstone</a></li>
+
+            <li><a href="#"><img src="../assets/images/navbar icon/wedding-l1.svg" class="icons"> Wedding</a>
+            </li>
+
+            <li><a href="#"><img src="../assets/images/navbar icon/gifting-l1.svg" class="icons"> Gifting</a>
+            </li>
+
+            <li><a href="#"><img src="../assets/images/navbar icon/tanishq-logo-more-updated.svg"></i> More</a>
+            </li>
+
+        </ul>
+
+    </div>
+
+    <div class="sidebar-overlay" id="sidebarOverlay"></div>
+
+
+
+    <!-- ================= HERO ================= -->
+
+    <!-- ================= HERO START ================= -->
+
+    <section class="hero-section">
+
+        <div class="container-fluid2">
+
+            <div class="swiper heroSwiper">
+
+                <div class="swiper-wrapper">
+
+                    <!-- Slide 1 -->
+                    <div class="swiper-slide">
+
+                        <picture>
+
+                            <!-- Mobile -->
+                            <source media="(max-width:767px)" srcset="../assets/images/hero/sm-banner1.jpg">
+
+                            <!-- Desktop -->
+                            <img src="../assets/images/hero/banner1.jpg" alt="Banner 1">
+
+                        </picture>
+
+                    </div>
+
+                    <!-- Slide 2 -->
+                    <div class="swiper-slide">
+
+                        <picture>
+
+                            <!-- Mobile -->
+                            <source media="(max-width:767px)" srcset="../assets/images/hero/sm-banner2.jpg">
+
+                            <!-- Desktop -->
+                            <img src="../assets/images/hero/banner2.jpg" alt="Banner 2">
+
+                        </picture>
+
+                    </div>
+
+                    <!-- Slide 3 -->
+                    <div class="swiper-slide">
+                        <picture>
+                            <source media="(max-width:767px)" srcset="../assets/images/hero/sm-banner3.jpg">
+                            <img src="../assets/images/hero/banner3.jpg" alt="Banner 3">
+                        </picture>
+                    </div>
+
+                    <!-- Slide 4 -->
+                    <div class="swiper-slide">
+                        <picture>
+                            <source media="(max-width:767px)" srcset="../assets/images/hero/sm-banner4.jpg">
+                            <img src="../assets/images/hero/banner4.jpg" alt="Banner 4">
+                        </picture>
+                    </div>
+
+                    <!-- Slide 5 -->
+                    <div class="swiper-slide">
+                        <picture>
+                            <source media="(max-width:767px)" srcset="../assets/images/hero/sm-banner5.jpg">
+                            <img src="../assets/images/hero/banner5.jpg" alt="Banner 5">
+                        </picture>
+                    </div>
+
+                    <!-- Slide 6 -->
+                    <div class="swiper-slide">
+                        <picture>
+                            <source media="(max-width:767px)" srcset="../assets/images/hero/sm-banner6.jpg">
+                            <img src="../assets/images/hero/banner6.jpg" alt="Banner 6">
+                        </picture>
+                    </div>
+
+                    <!-- Slide 7 -->
+                    <div class="swiper-slide">
+                        <picture>
+                            <source media="(max-width:767px)" srcset="../assets/images/hero/sm-banner7.jpg">
+                            <img src="../assets/images/hero/banner7.jpg" alt="Banner 7">
+                        </picture>
+                    </div>
+
+                </div>
+
+                <!-- Navigation
+                <div class="swiper-button-prev"></div>
+                <div class="swiper-button-next"></div> -->
+
+            </div>
+
+            <!-- Pagination Outside -->
+            <div class="hero-pagination">
+                <div class="swiper-pagination"></div>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ================= HERO END ================= -->
+
+    <!-- Collection -->
+
+    <section class="collection-section">
+
+        <div class="container-fluid">
+
+            <div class="collection-title">
+
+                <h2>Tanishq Collections</h2>
+
+                <p>Explore our newly launched collection</p>
+
+            </div>
+
+            <div class="collection-grid">
+
+                <!-- Left Big -->
+
+                <a href="#" class="card-big">
+
+                    <img src="../assets/images/collections/collection-1.jpg" alt="">
+
+                </a>
+
+                <!-- Right -->
+
+                <div class="right-grid">
+
+                    <a href="#" class="card-small">
+
+                        <img src="../assets/images/collections/collection-2.jpg" alt="">
+
+                    </a>
+
+                    <a href="#" class="card-small">
+
+                        <img src="../assets/images/collections/collection-3.jpg" alt="">
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Category -->
+    <!-- ==========================================
+                SHOP BY CATEGORY START
+    =========================================== -->
+
+    <section class="categories-section">
+
+        <div class="container-fluid">
+
+            <!-- Heading -->
+
+            <div class="categories-title">
+
+                <h2>Find Your Perfect Match</h2>
+
+                <p>Shop by Categories</p>
+
+            </div>
+
+            <!-- Category Grid -->
+            <div class="d-none d-md-block">
+                <div class="row g-3">
+
+                    <!-- Card 1 -->
+
+                    <div class="col-lg-3 col-md-6 col-6">
+                        <a href="#" class="category-card">
+
+                            <div class="category-image">
+                                <img src="../assets/images/categories/earrings.jpg" alt="">
+                            </div>
+
+                            <h3>Earrings</h3>
+
+                        </a>
+                    </div>
+
+                    <!-- Card 2 -->
+
+                    <div class="col-lg-3 col-md-6 col-6">
+                        <a href="#" class="category-card">
+
+                            <div class="category-image">
+                                <img src="../assets/images/categories/ring.jpg" alt="">
+                            </div>
+
+                            <h3>Finger Rings</h3>
+
+                        </a>
+                    </div>
+                    <!-- Card 3 -->
+
+                    <div class="col-lg-3 col-md-6 col-6">
+                        <a href="#" class="category-card">
+
+                            <div class="category-image">
+                                <img src="../assets/images/categories/pendants.jpg" alt="">
+                            </div>
+
+                            <h3>Pendants</h3>
+
+                        </a>
+                    </div>
+
+                    <!-- Card 4 -->
+
+                    <div class="col-lg-3 col-md-6 col-6">
+                        <a href="#" class="category-card">
+
+                            <div class="category-image">
+                                <img src="../assets/images/categories/mangalsutra.jpg" alt="">
+                            </div>
+
+                            <h3>Mangalsutra</h3>
+
+                        </a>
+                    </div>
+
+                    <!-- Card 5 -->
+
+                    <div class="col-lg-3 col-md-6 col-6">
+                        <a href="#" class="category-card">
+
+                            <div class="category-image">
+                                <img src="../assets/images/categories/bracelets.jpg" alt="">
+                            </div>
+
+                            <h3>Bracelets</h3>
+
+                        </a>
+                    </div>
+
+                    <!-- Card 6 -->
+
+                    <div class="col-lg-3 col-md-6 col-6">
+                        <a href="#" class="category-card">
+
+                            <div class="category-image">
+                                <img src="../assets/images/categories/bangles.jpg" alt="">
+                            </div>
+
+                            <h3>Bangles</h3>
+
+                        </a>
+                    </div>
+
+                    <!-- Card 7 -->
+
+                    <div class="col-lg-3 col-md-6 col-6">
+                        <a href="#" class="category-card">
+
+                            <div class="category-image">
+                                <img src="../assets/images/categories/chains.jpg" alt="">
+                            </div>
+
+                            <h3>Chains</h3>
+
+                        </a>
+                    </div>
+
+                    <!-- View All Card -->
+
+                    <div class="col-lg-3 col-md-6 col-6">
+                        <a href="#" class="category-card">
+
+                            <div class="category-image">
+                                <img src="../assets/images/categories/view-all.jpg" alt="">
+                            </div>
+
+                            <h3>View All</h3>
+
+                        </a>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- /////////////// -->
+            <!-- mobile view -->
+            <!-- ?????????????? -->
+
+            <div id="categorySlider" class="carousel slide d-md-none">
+
+                <div class="carousel-inner">
+
+                    <div class="carousel-item active">
+                        <div class="row g-3">
+
+                            <!-- Card 1 -->
+
+                            <div class="col-6">
+                                <a href="#" class="category-card">
+
+                                    <div class="category-image">
+                                        <img src="../assets/images/categories/earrings.jpg" alt="">
+                                    </div>
+
+                                    <h3>Earrings</h3>
+
+                                </a>
+                            </div>
+
+                            <!-- Card 2 -->
+
+                            <div class="col-6">
+                                <a href="#" class="category-card">
+
+                                    <div class="category-image">
+                                        <img src="../assets/images/categories/ring.jpg" alt="">
+                                    </div>
+
+                                    <h3>Finger Rings</h3>
+
+                                </a>
+                            </div>
+                            <!-- Card 3 -->
+
+                            <div class="col-6">
+                                <a href="#" class="category-card">
+
+                                    <div class="category-image">
+                                        <img src="../assets/images/categories/pendants.jpg" alt="">
+                                    </div>
+
+                                    <h3>Pendants</h3>
+
+                                </a>
+                            </div>
+
+                            <!-- Card 4 -->
+
+                            <div class="col-6">
+                                <a href="#" class="category-card">
+
+                                    <div class="category-image">
+                                        <img src="../assets/images/categories/mangalsutra.jpg" alt="">
+                                    </div>
+
+                                    <h3>Mangalsutra</h3>
+
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="carousel-item">
+                        <div class="row g-3">
+                            <!-- Card 5 -->
+
+                            <div class="col-6">
+                                <a href="#" class="category-card">
+
+                                    <div class="category-image">
+                                        <img src="../assets/images/categories/bracelets.jpg" alt="">
+                                    </div>
+
+                                    <h3>Bracelets</h3>
+
+                                </a>
+                            </div>
+
+                            <!-- Card 6 -->
+
+                            <div class="col-6">
+                                <a href="#" class="category-card">
+
+                                    <div class="category-image">
+                                        <img src="../assets/images/categories/bangles.jpg" alt="">
+                                    </div>
+
+                                    <h3>Bangles</h3>
+
+                                </a>
+                            </div>
+
+                            <!-- Card 7 -->
+
+                            <div class="col-6">
+                                <a href="#" class="category-card">
+
+                                    <div class="category-image">
+                                        <img src="../assets/images/categories/chains.jpg" alt="">
+                                    </div>
+
+                                    <h3>Chains</h3>
+
+                                </a>
+                            </div>
+
+                            <!-- View All Card -->
+
+                            <div class="col-6">
+                                <a href="#" class="category-card">
+
+                                    <div class="category-image">
+                                        <img src="../assets/images/categories/view-all.jpg" alt="">
+                                    </div>
+
+                                    <h3>View All</h3>
+
+                                </a>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+
+                <div class="carousel-indicators position-static mt-4">
+
+                    <button type="button" data-bs-target="#categorySlider" data-bs-slide-to="0" class="active">
+                    </button>
+
+                    <button type="button" data-bs-target="#categorySlider" data-bs-slide-to="1">
+                    </button>
+
+                </div>
+
+            </div>
+        </div>
+
+    </section>
+
+    <!-- ==========================================
+                SHOP BY CATEGORY END
+    =========================================== -->
+
+    <!-- trending section -->
+    <!-- ==========================================
+                TRENDING SECTION START
+    =========================================== -->
+
+    <section class="trending-section">
+
+        <div class="container-fluid">
+
+            <!-- Heading -->
+            <div class="trending-title text-center">
+                <h2>Trending Now</h2>
+                <p>Jewellery pieces everyone's eyeing right now</p>
+            </div>
+
+            <!-- Desktop / Tablet -->
+            <div class="row g-3 d-none d-md-flex">
+
+                <div class="col-lg-4 col-md-4">
+                    <a href="#" class="trending-card">
+                        <div class="trending-image">
+                            <img src="../assets/images/trending/Auspicious-Occasion.jpg">
+                        </div>
+                        <h3>Auspicious Occasion</h3>
+                    </a>
+                </div>
+
+                <div class="col-lg-4 col-md-4">
+                    <a href="#" class="trending-card">
+                        <div class="trending-image">
+                            <img src="../assets/images/trending/Gifting-Jewellery.jpg">
+                        </div>
+                        <h3>Gifting Jewellery</h3>
+                    </a>
+                </div>
+
+                <div class="col-lg-4 col-md-4">
+                    <a href="#" class="trending-card">
+                        <div class="trending-image">
+                            <img src="../assets/images/trending/Origami-Edit.jpg">
+                        </div>
+                        <h3>Origami Edit</h3>
+                    </a>
+                </div>
+
+            </div>
+
+            <!-- Mobile Slider -->
+            <div class="d-md-none">
+
+                <div class="mobile-scroll">
+
+                    <a href="#" class="mobile-card">
+                        <div class="trending-image">
+                            <img src="../assets/images/trending/Auspicious-Occasion.jpg">
+                        </div>
+                        <h3>Auspicious Occasion</h3>
+                    </a>
+
+                    <a href="#" class="mobile-card">
+                        <div class="trending-image">
+                            <img src="../assets/images/trending/Gifting-Jewellery.jpg">
+                        </div>
+                        <h3>Gifting Jewellery</h3>
+                    </a>
+
+                    <a href="#" class="mobile-card">
+                        <div class="trending-image">
+                            <img src="../assets/images/trending/Origami-Edit.jpg">
+                        </div>
+                        <h3>Origami Edit</h3>
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ==========================================
+                TRENDING SECTION END
+    =========================================== -->
+    <!-- tanishq world  -->
+    <section class="world-section">
+
+        <div class="container-fluid">
+
+            <!-- Heading -->
+            <div class="world-title text-center">
+                <h2>Tanishq World</h2>
+                <p>A companion for every occasion</p>
+            </div>
+
+            <div class="row g-2">
+
+                <!-- LEFT COLUMN -->
+                <div class="col-lg-6 col-md-6 col-6">
+
+                    <div class="row g-2">
+
+                        <!-- Wedding (Small) -->
+                        <div class="col-12">
+                            <a href="#" class="world-card1">
+                                <img src="../assets/images/world/wedding.jpg" alt="">
+                                <div class="overlay">
+                                    <h3>Wedding</h3>
+                                </div>
+                            </a>
+                        </div>
+
+                        <!-- Gold (Big) -->
+                        <div class="col-12">
+                            <a href="#" class="world-card3">
+                                <img src="../assets/images/world/gold.jpg" alt="">
+                                <div class="overlay">
+                                    <h3>Gold</h3>
+                                </div>
+                            </a>
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- RIGHT COLUMN -->
+                <div class="col-lg-6 col-md-6 col-6">
+
+                    <div class="row g-2">
+
+                        <!-- Diamond (Big) -->
+                        <div class="col-12">
+                            <a href="#" class="world-card2">
+                                <img src="../assets/images/world/diamond.jpg" alt="">
+                                <div class="overlay">
+                                    <h3>Diamond</h3>
+                                </div>
+                            </a>
+                        </div>
+
+                        <!-- Dailywear (Small) -->
+                        <div class="col-12">
+                            <a href="#" class="world-card4">
+                                <img src="../assets/images/world/dailywear.jpg" alt="">
+                                <div class="overlay">
+                                    <h3>Dailywear</h3>
+                                </div>
+                            </a>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+<!--=========================================
+            NEW ARRIVALS
+==========================================-->
+
+    <section class="new-arrivals-section">
+
+        <div>
+
+            <div class="banner">
+
+                <!-- Banner -->
+
+                <div class="new-arrivals-banner">
+
+                    <img src="../assets/images/new-arrivals/banner.jpg" alt="New Arrivals">
+
+                    <div class="banner-overlay">
+
+                        <div class="banner-content">
+
+                            <div class="banner-heading">
+
+                                <h2>New Arrivals</h2>
+
+                                <div class="new-badge">
+
+                                    <i class="bi bi-gem"></i>
+
+                                    <span>500+ New Items</span>
+
+                                </div>
+
+                            </div>
+
+                            <p>
+                                New Arrivals Dropping Daily,
+                                Monday through Friday.
+                                <br>
+                                Explore The Latest Launches Now!
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- Floating Cards -->
+
+                <div class="arrival-slider">
+
+                    <!-- Card 1 -->
+
+                    <a href="#" class="arrival-card">
+
+                        <div class="arrival-image">
+
+                            <img src="../assets/images/new-arrivals/silver-idol.jpg" alt="Silver Idols">
+
+                            <div class="arrival-overlay">
+
+                                <h3>Silver Idols</h3>
+
+                            </div>
+
+                        </div>
+
+                    </a>
+
+                    <!-- Card 2 -->
+
+                    <a href="#" class="arrival-card">
+
+                        <div class="arrival-image">
+
+                            <img src="../assets/images/new-arrivals/station-mangalsutra.jpg" alt="Station Mangalsutra">
+
+                            <div class="arrival-overlay">
+
+                                <h3>Station Mangalsutra</h3>
+
+                            </div>
+
+                        </div>
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Next Sections -->
+
+
+    <!-- Products -->
+    <!-- Footer -->
+
+
+
+    <!-- Bootstrap -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Swiper -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+    <!-- JavaScript -->
+    <script src="assets/js/navbar.js"></script>
+    <script src="assets/js/hero.js"></script>
+    <script src="assets/js/app.js"></script>
+
+</body>
+
+</html>

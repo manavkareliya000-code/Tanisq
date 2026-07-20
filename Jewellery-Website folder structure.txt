@@ -1,0 +1,54 @@
+Jewellery-Website/
+│
+├── index.html
+│
+├── assets/
+│   │
+│   ├── css/
+│   │   ├── style.css          // Common CSS
+│   │   ├── navbar.css
+│   │   ├── hero.css
+│   │   ├── category.css
+│   │   ├── collection.css
+│   │   ├── products.css
+│   │   ├── offers.css
+│   │   ├── review.css
+│   │   ├── footer.css
+│   │   ├── animations.css
+│   │   └── responsive.css
+│   │
+│   ├── js/
+│   │   ├── app.js             // Main JS
+│   │   ├── navbar.js
+│   │   ├── hero.js
+│   │   ├── category.js
+│   │   ├── collection.js
+│   │   ├── products.js
+│   │   ├── offers.js
+│   │   ├── review.js
+│   │   ├── animation.js
+│   │   └── helper.js
+│   │
+│   ├── images/
+│   │   ├── logo/
+│   │   ├── hero/
+│   │   ├── categories/
+│   │   ├── collections/
+│   │   ├── products/
+│   │   ├── banners/
+│   │   ├── icons/
+│   │   └── backgrounds/
+│   │
+│   └── videos/
+│
+├── components/
+│   ├── navbar.html
+│   ├── hero.html
+│   ├── category.html
+│   ├── collection.html
+│   ├── products.html
+│   ├── offers.html
+│   ├── review.html
+│   └── footer.html
+│
+└── README.md

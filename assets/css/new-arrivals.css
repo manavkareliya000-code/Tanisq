@@ -1,0 +1,495 @@
+/*=========================================
+        GOOGLE FONT
+=========================================*/
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:wght@300;400;500;600&family=Poppins:wght@300;400;500;600&display=swap');
+
+/*=========================================
+        NEW ARRIVALS
+=========================================*/
+
+.new-arrivals-section{
+    padding:30px 0 0px;
+    background:#fff;
+}
+
+.new-arrivals-section .container-fluid{
+    padding:0 35px;
+}
+
+/*=========================================
+        BANNER WRAPPER
+=========================================*/
+
+.banner{
+    position:relative;
+}
+
+/*=========================================
+        BANNER
+=========================================*/
+
+.new-arrivals-banner{
+    position:relative;
+    width:100%;
+    height:412px;
+    overflow:hidden;
+    border-radius:0;
+}
+
+.new-arrivals-banner img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    display:block;
+}
+
+/*=========================================
+        DARK OVERLAY
+=========================================*/
+
+.new-arrivals-banner::before{
+    content:"";
+    position:absolute;
+    inset:0;
+   
+}
+
+/*=========================================
+        BANNER CONTENT
+=========================================*/
+
+.banner-overlay{
+    position:absolute;
+    top:-80px;
+    left:20px;
+    width:100%;
+    height:100%;
+    display:flex;
+    align-items:center;
+    z-index:2;
+}
+
+.banner-content{
+    color:#fff;
+}
+
+.banner-heading{
+    display:flex;
+    align-items:center;
+    gap:10px;
+}
+
+.banner-heading h2{
+    font-family:"Fraunces",serif;
+    font-size:40px;
+    font-weight:400;
+    margin:0;
+    color:#fff;
+}
+
+.banner-content p{
+    font-family:"Fraunces",serif;
+    font-size:20px;
+    color:#fff;
+}
+
+/*=========================================
+        BADGE
+=========================================*/
+
+.new-badge{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    padding:10px 14px;
+    border-radius:40px;
+    background:#ffffff4d;
+    backdrop-filter:blur(10px);
+}
+
+.new-badge i{
+    color:#fff;
+    font-size:18px;
+}
+
+.new-badge span{
+    color:#fff;
+    font-size:15px;
+    font-weight:500;
+}
+
+/*=========================================
+        FLOATING CARDS
+=========================================*/
+
+.arrival-slider{
+    position:absolute;
+    left:50%;
+    transform:translateX(-50%);
+    bottom:-180px;
+
+    width:90%;
+
+    display:flex;
+    justify-content:center;
+    gap:25px;
+
+    z-index:20;
+}
+
+/*=========================================
+        ARRIVAL CARD
+=========================================*/
+
+.arrival-card{
+    width:49%;
+    height:336px;
+    padding:12px;
+    text-decoration:none;
+    display:block;
+    background:#fff;
+    border-radius:12px;
+    flex-shrink:0;
+}
+
+.arrival-image{
+    width:100%;
+    height:100%;
+    position:relative;
+    overflow:hidden;
+    border-radius:12px;
+    background:#fff;
+    box-shadow:0 20px 45px rgba(0,0,0,.18);
+}
+
+.arrival-image img{
+    width:100%;
+    height:auto;
+    object-fit:cover;
+    display:block;
+    transition:.5s ease;
+}
+
+.arrival-card:hover img{
+    transform:scale(1.08);
+}
+
+/*=========================================
+        CARD OVERLAY
+=========================================*/
+
+.arrival-overlay{
+    position:absolute;
+    left:0;
+    right:0;
+    bottom:0;
+    padding:12px 18px;
+}
+
+.arrival-overlay h3{
+    margin:0;
+    color:#fff;
+    font-family:"Fraunces",serif;
+    font-size:22px;
+    font-weight:400;
+}
+
+
+.arrival-card:hover .arrival-overlay span::after{
+    width:100%;
+}
+
+/*=========================================
+        CARD SHADOW
+=========================================*/
+
+.arrival-card:hover .arrival-image{
+    box-shadow:0 28px 60px rgba(0,0,0,.25);
+}
+
+
+/*==================================================
+            TABLET (1024px)
+==================================================*/
+@media (max-width:1024px){
+
+.new-arrivals-section{
+    padding:60px 0 170px;
+}
+
+.new-arrivals-section .container-fluid{
+    padding:0;
+}
+
+.new-arrivals-banner{
+    height:380px;
+}
+
+.banner-overlay{
+    left:40px;
+    top:-30px;
+}
+
+.banner-heading h2{
+    font-size:52px;
+}
+
+.banner-content p{
+    font-size:22px;
+}
+
+.new-badge{
+    padding:9px 15px;
+}
+
+.new-badge span{
+    font-size:15px;
+}
+
+.arrival-slider{
+
+    width:92%;
+
+    bottom:-145px;
+
+    gap:18px;
+
+}
+
+.arrival-card{
+
+    width:50%;
+
+    height:285px;
+
+    padding:8px;
+
+}
+
+.arrival-image{
+    border-radius:10px;
+}
+
+.arrival-overlay{
+    padding:15px;
+}
+
+.arrival-overlay h3{
+    font-size:18px;
+}
+
+}
+
+
+/*==================================================
+                MOBILE
+==================================================*/
+@media (max-width:768px){
+
+.new-arrivals-section{
+
+    padding:0 0 120px;
+
+}
+
+.new-arrivals-banner{
+
+    height:270px;
+
+}
+
+.banner-overlay{
+
+    left:22px;
+
+    top:8px;
+
+}
+
+.banner-heading{
+
+    flex-wrap:wrap;
+
+    gap:8px;
+
+}
+
+.banner-heading h2{
+
+    font-size:28px;
+
+    line-height:1.1;
+
+}
+
+.banner-content p{
+
+    font-size:14px;
+
+    line-height:1.4;
+
+}
+
+.new-badge{
+
+    padding:7px 12px;
+
+}
+
+.new-badge span{
+
+    font-size:13px;
+
+}
+
+.arrival-slider{
+
+    left:0;
+
+    transform:none;
+
+    width:100%;
+
+    padding-left:20px;
+
+    padding-right:31px;
+
+    margin-left:10px;
+
+    margin-right:10px;
+    bottom:-200px;
+
+    justify-content:flex-start;
+
+    overflow-x:auto;
+
+    overflow-y:hidden;
+
+    scroll-snap-type:x mandatory;
+
+    scrollbar-width:none;
+
+    gap:15px;
+
+}
+
+.arrival-slider::-webkit-scrollbar{
+
+    display:none;
+
+}
+
+.arrival-card{
+
+    flex:0 0 92%;
+
+    width:auto;
+
+    height:255px;
+
+    scroll-snap-align:start;
+
+    padding:8px;
+
+}
+
+.arrival-image{
+
+    border-radius:12px;
+
+}
+
+.arrival-image img{
+
+    height:100%;
+
+    object-fit:cover;
+
+}
+
+.arrival-overlay{
+
+    padding:14px;
+
+}
+
+.arrival-overlay h3{
+
+    font-size:17px;
+
+}
+
+}
+
+/*==================================================
+            SMALL MOBILE
+==================================================*/
+@media (max-width:480px){
+
+.new-arrivals-section{
+
+    padding-bottom:110px;
+
+}
+
+.new-arrivals-banner{
+
+    height:255px;
+
+}
+
+.banner-overlay{
+
+    left:18px;
+
+    top:8px;
+
+}
+
+.banner-heading h2{
+
+    font-size:24px;
+
+}
+
+.banner-content p{
+
+    font-size:13px;
+
+}
+
+.new-badge{
+
+    padding:6px 10px;
+
+}
+
+.new-badge span{
+
+    font-size:12px;
+
+}
+
+.arrival-slider{
+
+    padding-left:16px;
+    margin-left:4px;
+    gap:12px;
+
+}
+
+.arrival-card{
+
+    flex:0 0 110%;
+    
+    height:235px;
+
+}
+
+.arrival-overlay h3{
+
+    font-size:16px;
+
+}
+
+}

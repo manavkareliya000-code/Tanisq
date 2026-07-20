@@ -1,0 +1,261 @@
+/*=========================================
+        GOOGLE FONT
+=========================================*/
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+/*=========================================
+        RESET
+=========================================*/
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#fff;
+}
+
+/*=========================================
+        WORLD SECTION
+=========================================*/
+
+.world-section{
+    padding:55px 0;
+}
+
+.world-section .container-fluid{
+    padding:0 35px;
+}
+
+/*=========================================
+        TITLE
+=========================================*/
+
+.world-title{
+    margin-bottom:35px;
+}
+
+.world-title h2{
+    font-size: 50px;
+    font-family: "Fraunces", serif;
+    font-weight:400;
+    color:#4b1f24;
+    margin-bottom:-4px;
+}
+
+.world-title p{
+    font-size:28px;
+    font-family: "Fraunces", serif;
+     color: #56544e;
+}
+
+/*=========================================
+        CARD
+=========================================*/
+
+.world-card1,
+.world-card2,
+.world-card3,
+.world-card4{
+    display:block;
+    overflow:hidden;
+    border-radius:12px;
+    position:relative;
+}
+
+.world-card1 img,
+.world-card4 img{
+    width:100%;
+    aspect-ratio: 1.57;
+    object-fit:cover;
+    transition:.5s;
+}
+
+.world-card2 img,
+.world-card3 img{
+    width:100%;
+    aspect-ratio: 1.40;
+    object-fit:cover;
+    transition:.5s;
+}
+
+.world-card1:hover img,
+.world-card2:hover img,
+.world-card3:hover img,
+.world-card4:hover img{
+    transform:scale(1.05);
+}
+
+/*=========================================
+        OVERLAY
+=========================================*/
+
+.overlay{
+    position:absolute;
+    left:0;
+    right:0;
+    bottom:0;
+    padding:60px 20px 30px;
+    background:linear-gradient(to top,
+    rgba(96,20,20,.65),
+    rgba(96,20,20,.30),
+    transparent);
+}
+
+.overlay h3{
+    color:#fff;
+    text-align:center;
+    font-size:34px;
+    font-family:Georgia,serif;
+    font-weight:600;
+    margin:0;
+}
+
+/*=========================================
+        LARGE LAPTOP
+=========================================*/
+
+@media(max-width:1400px){
+
+
+
+.world-title h2{
+    font-size:56px;
+}
+
+.world-title p{
+    font-size:25px;
+}
+
+}
+
+/*=========================================
+        LAPTOP
+=========================================*/
+
+@media(max-width:1200px){
+
+
+.world-title h2{
+    font-size:48px;
+}
+
+.world-title p{
+    font-size:22px;
+}
+
+.overlay h3{
+    font-size:28px;
+}
+
+}
+
+/*=========================================
+        TABLET
+=========================================*/
+
+@media(max-width:992px){
+
+.world-section{
+    padding:50px 0;
+}
+
+.world-section .container-fluid{
+    padding:0 18px;
+}
+
+.world-title{
+    margin-bottom:35px;
+}
+
+.world-title h2{
+    font-size:40px;
+}
+
+.world-title p{
+    font-size:20px;
+}
+
+
+.overlay{
+    padding:40px 15px 20px;
+}
+
+.overlay h3{
+    font-size:24px;
+}
+
+}
+
+/*=========================================
+        MOBILE
+=========================================*/
+
+@media(max-width:768px){
+
+.world-section{
+    padding:35px 0;
+}
+
+.world-section .container-fluid{
+    padding:0 12px;
+}
+
+.world-title{
+    margin-bottom:25px;
+}
+
+.world-title h2{
+    font-size:30px;
+}
+
+.world-title p{
+    font-size:17px;
+}
+
+.world-card{
+    border-radius:16px;
+}
+
+.world-card1 img,
+.world-card4 img{
+    aspect-ratio: 0.72;
+}
+
+.world-card2 img,
+.world-card3 img{
+    aspect-ratio: 0.91;
+}
+
+.overlay{
+    padding:30px 12px 18px;
+}
+
+.overlay h3{
+    font-size:22px;
+}
+
+}
+
+/*=========================================
+        SMALL MOBILE
+=========================================*/
+
+@media(max-width:576px){
+
+.world-title h2{
+    font-size:26px;
+}
+
+.world-title p{
+    font-size:15px;
+}
+
+.overlay h3{
+    font-size:14px;
+}
+
+}

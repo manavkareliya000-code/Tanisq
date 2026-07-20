@@ -1,0 +1,302 @@
+/*=========================================
+        GOOGLE FONT
+=========================================*/
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+/*=========================================
+        RESET
+=========================================*/
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background: #ffffff;
+}
+
+/*=========================================
+        HERO SECTION
+=========================================*/
+
+.hero-section {
+    width: 100%;
+    padding: 25px 0 35px;
+}
+
+.container-fluid2 {
+    max-width: 100%;
+}
+
+/*=========================================
+        SWIPER
+=========================================*/
+
+.heroSwiper {
+    width: 100%;
+    /* overflow:hidden; */
+
+}
+
+/*=========================================
+        SLIDE
+=========================================*/
+
+.swiper-slide {
+
+    border-radius: 12px;
+
+    overflow: hidden;
+
+    transition: .45s;
+
+    cursor: pointer;
+
+}
+
+.swiper-slide-active {
+
+    opacity: 1;
+
+}
+
+.swiper-slide picture,
+.swiper-slide img {
+
+    display: block;
+
+    width: 100%;
+
+}
+
+.swiper-slide img {
+
+    width: 100%;
+
+    /* height:100%; */
+
+    display: block;
+
+    object-fit: contain;
+
+    border-radius: 12px;
+
+}
+
+/*=========================================
+        ARROWS
+=========================================*/
+
+.swiper-button-next,
+.swiper-button-prev {
+
+    width: 52px;
+    height: 52px;
+
+    /* border-radius:50%; */
+
+    background: #fff;
+
+    color: #5d1d24;
+
+    box-shadow: 0 10px 25px rgba(0, 0, 0, .15);
+
+    transition: .3s;
+
+}
+
+.swiper-button-next:hover,
+.swiper-button-prev:hover {
+
+    background: #5d1d24;
+    color: #fff;
+
+}
+
+.swiper-button-next::after,
+.swiper-button-prev::after {
+
+    font-size: 18px;
+    font-weight: bold;
+
+}
+
+/*=========================================
+        PAGINATION
+=========================================*/
+
+.hero-pagination {
+
+    margin-top: 25px;
+
+    display: flex;
+
+    justify-content: center;
+
+}
+
+.swiper-pagination {
+
+    position: relative !important;
+
+}
+
+.swiper-pagination-bullet {
+
+    width: 12px;
+    height: 12px;
+
+    background: #cfcfcf;
+
+    opacity: 1;
+
+    transition: .3s;
+
+}
+
+.swiper-pagination-bullet-active {
+
+    width: 28px;
+
+    border-radius: 20px;
+
+    background: #7d2d33;
+
+}
+
+/*=========================================
+        HOVER
+=========================================*/
+
+
+
+/*=========================================
+        DESKTOP
+=========================================*/
+
+@media(max-width:1400px) {
+
+    .heroSwiper {
+
+        padding: 0 80px;
+
+    }
+
+    .swiper-slide img {
+
+        height: 560px;
+
+    }
+
+}
+
+/*=========================================
+        LAPTOP
+=========================================*/
+
+@media(max-width:1200px) {
+
+    .heroSwiper {
+
+        padding: 0 50px;
+
+    }
+
+    .swiper-slide img {
+
+        height: 500px;
+
+    }
+
+    .swiper-slide img {
+
+        height: 320px;
+
+    }
+
+
+}
+
+/*=========================================
+        TABLET
+=========================================*/
+
+@media(max-width:992px) {
+
+    .heroSwiper {
+
+        padding: 0 20px;
+
+    }
+
+    .swiper-slide {
+
+        transform: scale(.95);
+
+        opacity: 1;
+
+    }
+
+
+}
+
+/*=========================================
+        MOBILE
+=========================================*/
+
+@media(max-width:768px) {
+
+    .hero-section {
+
+        padding: 15px 0 25px;
+
+    }
+
+    .heroSwiper {
+
+        padding: 0 10px;
+
+
+    }
+
+        /* .swiper-slide img{
+
+            aspect-ratio:9/16;
+            border-radius:14px;
+
+        } */
+
+
+    .swiper-button-next,
+    .swiper-button-prev {
+
+        display: none;
+
+    }
+
+    .hero-pagination {
+
+        margin-top: 18px;
+
+    }
+
+}
+
+/*=========================================
+        SMALL MOBILE
+=========================================*/
+
+@media(max-width:576px) {
+
+    .swiper-slide img{
+
+        aspect-ratio:9/16;
+        border-radius:14px;
+
+    }
+
+
+}
