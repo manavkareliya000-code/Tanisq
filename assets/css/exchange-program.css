@@ -1,0 +1,342 @@
+/*=========================================
+        GOOGLE FONT
+=========================================*/
+
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:wght@300;400;500;600&family=Poppins:wght@300;400;500;600&display=swap');
+
+/*=========================================
+        EXCHANGE PROGRAM
+=========================================*/
+
+.exchange-section{
+    padding:50px 0 0;
+    background:#fff;
+}
+
+.exchange-section .container-fluid{
+    padding:0;
+}
+
+/*=========================================
+        HEADING
+=========================================*/
+
+.exchange-heading{
+    text-align:center;
+    margin-bottom:60px;
+}
+
+.exchange-heading h2{
+    font-family:"Fraunces",serif;
+    font-size:50px;
+    font-weight:400;
+    color:#1f1a17;
+    margin-bottom:12px;
+    line-height:1.1;
+}
+
+.exchange-heading p{
+    font-family:"Fraunces",serif;
+    font-size:32px;
+    font-weight:400;
+    color:#7a6f66;
+    margin:0;
+}
+
+/*=========================================
+        VIDEO WRAPPER
+=========================================*/
+
+.exchange-video-wrapper{
+    position:relative;
+    width:100%;
+    height:500px;
+    overflow:hidden;
+    background:#000;
+}
+
+/*=========================================
+        VIDEO
+=========================================*/
+
+.exchange-video{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    display:block;
+}
+
+/*=========================================
+        OVERLAY
+=========================================*/
+
+.exchange-overlay{
+    position:absolute;
+    inset:0;
+    background:linear-gradient(to right,
+        rgba(0,0,0,.45) 0%,
+        rgba(0,0,0,.20) 40%,
+        rgba(0,0,0,0) 70%);
+    display:flex;
+    align-items:flex-end;
+}
+
+/*=========================================
+        CONTENT
+=========================================*/
+
+.exchange-content{
+    padding:0 80px 60px;
+    max-width:700px;
+}
+
+.exchange-content h3{
+    font-family:"Fraunces",serif;
+    font-size:64px;
+    line-height:1.08;
+    font-weight:300;
+    color:#fff;
+    margin-bottom:35px;
+}
+
+/*=========================================
+        BUTTON
+=========================================*/
+
+.exchange-btn{
+    display:inline-flex;
+   position: absolute;
+    left: 50%;
+    top: 70%;
+    transform: translate(-50%, 50%);
+    align-items:center;
+    gap:18px;
+   
+    padding:20px 42px;
+
+    background:#fff;
+    border:1px solid #7b2b2b;
+    border-radius:60px;
+
+    color:#2c1717;
+    text-decoration:none;
+
+    font-family:"Fraunces",serif;
+    font-size:20px;
+    transition:.35s;
+}
+
+.exchange-btn:hover{
+    background:#7b2b2b;
+    color:#fff;
+}
+
+.exchange-btn i{
+    font-size:20px;
+}
+
+/*=========================================
+        PLAY BUTTON
+=========================================*/
+
+.video-toggle{
+
+    position:absolute;
+    left:50%;
+    top:50%;
+
+    transform:translate(-50%,-50%);
+
+    width:120px;
+    height:120px;
+
+    border:none;
+    border-radius:50%;
+
+    background:rgba(255,255,255,.18);
+    backdrop-filter:blur(12px);
+
+    color:#fff;
+    cursor:pointer;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    transition:.35s;
+}
+
+.video-toggle:hover{
+    background:rgba(255,255,255,.28);
+}
+
+.video-toggle i{
+    font-size:54px;
+}
+
+/*=========================================
+        LAPTOP
+=========================================*/
+
+@media(max-width:1400px){
+
+.exchange-heading h2{
+    font-size:56px;
+}
+
+.exchange-heading p{
+    font-size:28px;
+}
+
+.exchange-video-wrapper{
+    /* height:500px; */
+}
+
+.exchange-content h3{
+    font-size:24px;
+}
+
+}
+
+/*=========================================
+        TABLET
+=========================================*/
+
+@media(max-width:992px){
+
+.exchange-section{
+    padding-top:70px;
+}
+
+.exchange-heading{
+    margin-bottom:40px;
+}
+
+.exchange-heading h2{
+    font-size:44px;
+}
+
+.exchange-heading p{
+    font-size:22px;
+}
+
+.exchange-video-wrapper{
+    height:450px;
+}
+
+.exchange-content{
+    padding:0 35px 35px;
+}
+
+.exchange-content h3{
+    font-size:20px;
+    margin-bottom:22px;
+}
+
+.exchange-btn{
+    font-size:20px;
+    padding:16px 30px;
+}
+
+.video-toggle{
+    width:90px;
+    height:90px;
+}
+
+.video-toggle i{
+    font-size:42px;
+}
+
+}
+
+/*=========================================
+        MOBILE
+=========================================*/
+
+@media(max-width:768px){
+
+.exchange-section{
+    padding-top:55px;
+}
+
+.exchange-heading h2{
+    font-size:34px;
+}
+
+.exchange-heading p{
+    font-size:18px;
+}
+
+.exchange-video-wrapper{
+    height:320px;
+}
+
+.exchange-overlay{
+    align-items:flex-end;
+}
+
+.exchange-content{
+    padding:0 20px 20px;
+}
+
+.exchange-content h3{
+    font-size:26px;
+    line-height:1.2;
+    margin-bottom:18px;
+}
+
+.exchange-btn{
+    font-size:17px;
+    padding:12px 22px;
+    top: 60%;
+    gap:10px;
+}
+
+.video-toggle{
+    width:70px;
+    height:70px;
+}
+
+.video-toggle i{
+    font-size:34px;
+}
+
+}
+
+/*=========================================
+        SMALL MOBILE
+=========================================*/
+
+@media(max-width:480px){
+
+.exchange-heading h2{
+    font-size:28px;
+}
+
+.exchange-heading p{
+    font-size:16px;
+}
+
+.exchange-video-wrapper{
+    height:250px;
+}
+
+.exchange-content h3{
+    font-size:20px;
+}
+
+.exchange-btn{
+    font-size:15px;
+    padding:10px 18px;
+}
+
+.video-toggle{
+    width:58px;
+    height:58px;
+}
+
+.video-toggle i{
+    font-size:28px;
+}
+
+}

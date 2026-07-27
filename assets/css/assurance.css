@@ -1,0 +1,235 @@
+/*=========================================
+        GOOGLE FONT
+=========================================*/
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+/*=========================================
+        TANISHQ ASSURANCE
+=========================================*/
+
+.assurance-section{
+    /* padding:90px 0; */
+    background:#fff;
+}
+
+.assurance-section .container-fluid{
+    padding:0 40px;
+    max-width:1700px;
+    margin:auto;
+}
+
+/*=========================================
+        WRAPPER
+=========================================*/
+
+.assurance-wrapper{
+    display:flex;
+    align-items:center;
+    border-top:1px solid #e5e5e5;
+}
+
+/*=========================================
+        LEFT
+=========================================*/
+
+.assurance-left{
+    width:50%;  
+    padding:120px 70px;
+    border-right:1px solid #e5e5e5;
+}
+
+.assurance-left h2{
+    font-family:"Fraunces",serif;
+    font-size:50px;
+    font-weight:400;
+    /* line-height:1.1; */
+    margin-bottom:24px;
+}
+
+.assurance-left .black{
+    color:#1b1b1b;
+}
+
+.assurance-left .red{
+    color:#8b2b2b;
+}
+
+.assurance-left p{
+    font-family:"Fraunces",serif;
+    font-size:30px;
+    color:#7d7d7d;
+    line-height:1.4;
+}
+
+/*=========================================
+        RIGHT
+=========================================*/
+
+.assurance-right{
+    width:50%;
+    display:flex;
+    justify-content:space-evenly;
+    align-items:center;
+    text-align:center;
+    padding:80px 30px;
+    gap:20px;
+}
+
+/*=========================================
+        ITEM
+=========================================*/
+
+.assurance-item{
+    flex:1;
+}
+
+.assurance-item img{
+    width:80px;
+    height:80px;
+    object-fit:contain;
+    margin-bottom:5px;
+}
+
+.assurance-item h4{
+    font-family:"Fraunces",serif;
+    font-size:28px;
+    font-weight:400;
+    line-height:1.3;
+    color:#3f1818;
+}
+
+/*=========================================
+        HOVER
+=========================================*/
+
+.assurance-item img{
+    transition:.35s;
+}
+
+.assurance-item:hover img{
+    transform:translateY(-6px);
+}
+
+/*=========================================
+        LAPTOP
+=========================================*/
+
+@media(max-width:1400px){
+
+.assurance-left h2{
+    font-size:50px;
+}
+
+.assurance-left p{
+    font-size:28px;
+}
+
+.assurance-item h4{
+    font-size:24px;
+}
+
+}
+
+/*=========================================
+        TABLET
+=========================================*/
+
+@media(max-width:992px){
+
+.assurance-wrapper{
+    flex-direction:column;
+}
+
+.assurance-left{
+    width:100%;
+    text-align:center;
+    /* padding:70px 30px; */
+}
+
+.assurance-right{
+    width:100%;
+    padding:0px 0px;
+}
+
+.assurance-left h2{
+    font-size:50px;
+}
+
+.assurance-left p{
+    font-size:24px;
+}
+
+.assurance-item img{
+    width:65px;
+    height:65px;
+}
+
+.assurance-item h4{
+    font-size:20px;
+}
+
+}
+
+/*=========================================
+        MOBILE
+=========================================*/
+
+@media(max-width:768px){
+
+.assurance-section{
+    padding:60px 0;
+}
+
+.assurance-section .container-fluid{
+    padding:0 15px;
+}
+
+.assurance-left{
+    padding:50px 20px;
+}
+
+.assurance-left h2{
+    font-size:42px;
+}
+
+.assurance-left p{
+    font-size:19px;
+}
+
+.assurance-item img{
+    width:58px;
+    height:58px;
+    margin-bottom:15px;
+}
+
+.assurance-item h4{
+    font-size:18px;
+}
+
+}
+
+/*=========================================
+        SMALL MOBILE
+=========================================*/
+
+@media(max-width:480px){
+
+.assurance-left h2{
+    font-size:34px;
+}
+
+.assurance-left p{
+    font-size:17px;
+}
+
+.assurance-item img{
+    width:50px;
+    height:50px;
+}
+
+.assurance-item h4{
+    font-size:12px;
+}
+
+}

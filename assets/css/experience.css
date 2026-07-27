@@ -1,0 +1,305 @@
+/*=========================================
+        TANISHQ EXPERIENCE
+=========================================*/
+
+.experience-section {
+    width: 100%;
+    padding: 60px 20px;
+    background: #fff;
+}
+
+.experience-section .container-fluid {
+    max-width: 1400px;
+    margin: auto;
+   
+    border-radius: 18px;
+    overflow: hidden;
+    padding: 60px 0 0;
+}
+
+/*=========================================
+        HEADING
+=========================================*/
+
+.experience-heading {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.experience-heading h2 {
+    font-family: "Cormorant Garamond", serif;
+    font-size: 48px;
+    font-weight: 500;
+    color: #2a0f0f;
+    margin-bottom: 8px;
+}
+
+.experience-heading p {
+    font-family: "Cormorant Garamond", serif;
+    font-size: 24px;
+    color: #8d7464;
+    margin: 0;
+}
+
+/*=========================================
+DESKTOP GRID=========================================*/ 
+.experience-grid {
+    display: block;
+}
+
+.experience-grid .row {
+    margin: 0;
+}
+
+.experience-grid .col-lg-4,
+.experience-grid .col-md-4 {
+    padding: 0;
+}
+
+/*=========================================
+        MOBILE SWIPER
+=========================================*/
+
+.experienceSwiper {
+    display: none;
+    width: 100%;
+    overflow: hidden;
+}
+
+.experienceSwiper .swiper-slide {
+    height: auto;
+}
+
+/*=========================================
+        CARD
+=========================================*/
+
+.experience-card {
+    display: block;
+    text-decoration: none;
+    background: #fff;
+    border: 1px solid #ededed;
+    overflow: hidden;
+}
+
+.experience-image {
+    width: 100%;
+    height: 430px;
+    overflow: hidden;
+}
+
+.experience-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: .5s;
+    display: block;
+}
+
+.experience-card:hover img {
+    transform: scale(1.06);
+}
+
+/*=========================================
+        TITLE
+=========================================*/
+
+.experience-title {
+
+    height: 70px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    position: relative;
+
+    border-top: 1px solid #ececec;
+
+    background: #fff;
+}
+
+.experience-title h4 {
+
+    margin: 0;
+
+    font-family: "Cormorant Garamond", serif;
+
+    font-size: 18px;
+
+    color: #2b1313;
+
+    font-weight: 600;
+
+    text-transform: uppercase;
+
+    letter-spacing: .5px;
+}
+
+.experience-title i {
+
+    display: none;
+
+}
+
+/*=========================================
+        PAGINATION
+=========================================*/
+
+.experienceSwiper .swiper-pagination {
+
+    display: none;
+
+}
+
+/*=========================================
+        TABLET
+=========================================*/
+
+@media(max-width:991px) {
+
+    .experience-section {
+
+        padding: 50px 16px;
+
+    }
+
+    .experience-section .container-fluid {
+
+        padding-top: 45px;
+
+    }
+
+    .experience-heading h2 {
+
+        font-size: 42px;
+
+    }
+
+    .experience-heading p {
+
+        font-size: 22px;
+
+    }
+
+    .experience-image {
+
+        height: 320px;
+
+    }
+
+    .experience-title {
+
+        height: 65px;
+
+    }
+
+    .experience-title h4 {
+
+        font-size: 16px;
+
+    }
+
+}
+@media(min-width:768px){
+
+.experience-grid{
+    display:block;
+}
+
+.experienceSwiper{
+    display:none;
+}
+
+}
+
+/*=========================================
+        TABLET & MOBILE
+=========================================*/
+
+@media(max-width:767px) {
+
+    .experience-grid {
+        display: none;
+    }
+
+    .experienceSwiper {
+        display: block;
+        padding: 0 16px 45px;
+    }
+
+    .experienceSwiper .swiper-wrapper {
+        border: 1px solid #e8e8e8;
+        border-radius: 14px;
+        display: flex !important;
+    }
+
+    .experienceSwiper .swiper-slide {
+        width: 100% !important;
+        flex-shrink: 0;
+    }
+
+    .experience-section {
+        padding: 40px 12px;
+    }
+
+    .experience-section .container-fluid {
+        padding: 40px 0 30px;
+        border-radius: 20px;
+    }
+
+    .experience-heading {
+        margin-bottom: 28px;
+    }
+
+    .experience-heading h2 {
+        font-size: 30px;
+    }
+
+    .experience-heading p {
+        font-size: 18px;
+    }
+
+    .experience-image {
+        height: 420px;
+    }
+
+    .experience-title {
+        height: 82px;
+        justify-content: space-between;
+        padding: 0 28px;
+    }
+
+    .experience-title h4 {
+        font-size: 20px;
+        text-transform: none;
+    }
+
+    .experience-title i {
+        display: block;
+        font-size: 34px;
+        color: #7d2b2d;
+    }
+
+    .experienceSwiper .swiper-pagination {
+        display: block;
+        position: relative;
+        margin-top: 28px;
+    }
+
+    .experienceSwiper .swiper-pagination-bullet {
+        width: 10px;
+        height: 10px;
+        background: #d8c8ca;
+        opacity: 1;
+    }
+
+    .experienceSwiper .swiper-pagination-bullet-active {
+        width: 28px;
+        border-radius: 10px;
+        background: #7d2b2d;
+    }
+
+}

@@ -1,0 +1,560 @@
+/*=========================================
+        GIFT + EXCHANGE SECTION
+=========================================*/
+
+.gift-exchange-section {
+    max-width: 1400px;
+    margin: 90px auto;
+    padding: 0 30px;
+
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 28px;
+}
+
+/*=========================================
+        COMMON CARD
+=========================================*/
+
+.gift-card {
+
+    position: relative;
+
+    min-height: 280px;
+
+    border-radius: 30px;
+
+    overflow: hidden;
+
+    background: #F8F3EE;
+
+    display: flex;
+
+    align-items: center;
+
+    padding: 50px;
+}
+
+/*=========================================
+        LEFT CARD
+=========================================*/
+
+.gift-card {
+
+    background: #f2e7e9;
+
+}
+
+.gift-icon {
+
+    position: absolute;
+
+    left: 30px;
+    bottom: 40px;
+    z-index: 1;
+    width: 115px;
+}
+
+.gift-content {
+
+    margin-left: 120px;
+    margin-top: -110px;
+
+    z-index: 2;
+}
+
+.gift-content h2 {
+
+    font-size: 53px;
+
+    font-family: "Fraunces", serif;
+
+    color: #832729;
+
+    margin-bottom: 20px;
+
+    font-weight: 400;
+}
+
+.gift-content p {
+
+    font-size: 20px;
+
+    color: #56544E;
+
+    line-height: 1.6;
+
+    margin-bottom: 28px;
+}
+
+.gift-content span {
+
+    font-weight: 700;
+
+    letter-spacing: 1px;
+
+    color: #832729;
+}
+
+.gift-card::before {
+    width: 40px;
+    height: 100%;
+    left: 70px;
+    top: 0;
+}
+
+.gift-card::after {
+    width: 100%;
+    height: 40px;
+    left: 0;
+    bottom: 80px;
+}
+
+.gift-card::before,
+.gift-card::after {
+    content: '';
+    position: absolute;
+    background: linear-gradient(0.03deg, #a83235 -16.73%, #631517 99.59%);
+}
+
+/*=========================================
+        RIGHT CARD
+=========================================*/
+
+.exchange-card {
+
+    position: relative;
+
+}
+
+.exchange-card picture {
+    display: block;
+    width: 100%;
+    height: 100%;
+}
+
+.exchange-card .exchange-bg {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.exchange-card .exchange-content {
+
+    position: absolute;
+    top: 0;
+    left: 0;
+    padding: 113px 80px 50px;
+}
+
+.exchange-icon {
+
+    width: 120px;
+
+    margin-bottom: 25px;
+}
+
+.exchange-content h2 {
+
+    font-family: "Fraunces", serif;
+
+    font-size: 24px;
+
+    color: #300708;
+
+    font-weight: 400;
+
+    margin-bottom: 20px;
+}
+
+.exchange-content p {
+
+    color: #300708;
+
+    font-size: 16px;
+
+    margin-bottom: 28px;
+}
+
+/*=========================================
+        BUTTONS
+=========================================*/
+
+.exchange-card a.cta {
+    border: 1px solid #d89946;
+}
+
+a.cta {
+    font: 400 18px "Fraunces", serif;
+    color: #070202 !important;
+    border: 1px solid #832729;
+    background: #fff;
+    border-radius: 30px;
+    height: 60px;
+    padding: 12px 28px;
+    display: flex;
+    width: 190px;
+    /* justify-content: space-between; */
+    gap: 10px;
+    align-items: center;
+    margin: 45px 0 0 0;
+    text-decoration: none;
+}
+
+
+
+/*=========================================
+        LARGE LAPTOP
+=========================================*/
+
+@media(max-width:1200px) {
+
+    .gift-card,
+    .exchange-card {
+
+        padding: 40px;
+
+        min-height: 300px;
+    }
+
+    .gift-content {
+
+        margin-left: 95px;
+    }
+
+    .gift-content h2 {
+
+        font-size: 40px;
+    }
+
+    .gift-content p {
+
+        font-size: 20px;
+    }
+
+    .exchange-content h2 {
+
+        font-size: 30px;
+    }
+
+}
+
+/*=========================================
+            TABLET
+=========================================*/
+
+@media (max-width:991px) {
+
+    .gift-exchange-section {
+
+        grid-template-columns: 1fr;
+        gap: 22px;
+        padding: 0 18px;
+        margin: 60px auto;
+
+    }
+
+    /* Exchange first */
+    .exchange-card {
+        order: 1;
+    }
+
+    /* Gift second */
+    .gift-card {
+        order: 2;
+    }
+
+    .gift-card,
+    .exchange-card {
+
+        min-height: auto;
+        border-radius: 28px;
+
+    }
+
+    .exchange-card {
+
+        display: flex;
+        justify-content: center;
+        align-items: center;
+
+    }
+
+    .exchange-card .exchange-bg {
+
+        width: 100%;
+        height: auto;
+        display: block;
+
+    }
+
+    .exchange-card .exchange-content {
+
+        position: absolute;
+        inset: 0;
+
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+
+        text-align: center;
+
+        padding: 50px 45px;
+
+    }
+
+    .exchange-icon {
+
+        width: 78px;
+        margin-bottom: 18px;
+
+    }
+
+    .exchange-content h2 {
+
+        font-size: 28px;
+        line-height: 1.35;
+
+    }
+
+    .exchange-content p {
+
+        font-size: 17px;
+        line-height: 1.6;
+        margin-bottom: 18px;
+
+    }
+
+    .gift-card {
+
+        min-height: 520px;
+
+    }
+
+    .gift-content {
+
+        margin: 0;
+        margin-left: 90px;
+        margin-top: -20px;
+
+    }
+
+    .gift-content h2 {
+
+        font-size: 50px;
+
+    }
+
+    .gift-content p {
+
+        font-size: 22px;
+
+    }
+
+    .gift-icon {
+
+        width: 95px;
+        left: 13px;
+        bottom: 26px;
+
+    }
+
+    .gift-card::before {
+
+        left: 48px;
+        width: 24px;
+
+    }
+
+    .gift-card::after {
+
+        height: 24px;
+        bottom: 55px;
+
+    }
+
+    a.cta {
+
+        width: 185px;
+        height: 56px;
+        margin-top: 22px;
+
+    }
+
+}
+
+/*=========================================
+            MOBILE
+=========================================*/
+
+@media (max-width:576px) {
+
+    .gift-exchange-section {
+
+        grid-template-columns: 1fr;
+        padding: 0 12px;
+        gap: 18px;
+        margin: 35px auto;
+
+    }
+
+    /* Exchange First */
+    .exchange-card {
+        order: 1;
+    }
+
+    /* Gift Second */
+    .gift-card {
+        order: 2;
+    }
+
+    /*=========================================
+            EXCHANGE CARD
+=========================================*/
+
+
+    .exchange-card {
+        position: relative;
+        width: 100%;
+        /* overflow: hidden; */
+        border-radius: 24px;
+        padding: 0px;
+        margin: 0 0 40px 0;
+    }
+
+    .exchange-card picture {
+        width: 100%;
+        height: 100%;
+    }
+
+    .exchange-card .exchange-bg {
+        display: block;
+        width: 100%;
+        height: auto;
+    }
+
+    .exchange-card .exchange-content {
+        position: absolute;
+        inset: 0;
+
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+
+        text-align: center;
+
+        padding: 18px;
+    }
+
+    .exchange-icon {
+        width: 55px;
+        margin-bottom: 10px;
+    }
+
+    .exchange-content h2 {
+        font-size: 14px;
+        margin-bottom: 10px;
+    }
+
+    .exchange-content p {
+        font-size: 12px;
+        margin-bottom: 0px;
+    }
+
+    .exchange-card .cta {
+        margin-top: 0px;
+        width: 200px;
+        height: 44px;
+        font-size: 11px;
+        text-transform: uppercase;
+        border: none !important;
+        background-color: transparent;
+    }
+
+
+    /*=========================================
+            GIFT CARD
+=========================================*/
+
+    .gift-card {
+
+        min-height: 420px;
+        padding: 25px;
+        border-radius: 24px;
+
+    }
+
+    .gift-content {
+
+        margin-left: 68px;
+        margin-top: 18px;
+
+    }
+
+    .gift-content h2 {
+
+        font-size: 34px;
+        margin-bottom: 12px;
+
+    }
+
+    .gift-content p {
+
+        font-size: 16px;
+        line-height: 1.55;
+
+    }
+
+    .gift-icon {
+
+        width: 72px;
+        left: 19px;
+        bottom: 24px;
+
+    }
+
+    /* Ribbon */
+
+    .gift-card::before {
+
+        width: 20px;
+        left: 48px;
+
+    }
+
+    .gift-card::after {
+
+        height: 20px;
+        bottom: 52px;
+
+    }
+
+    /*=========================================
+            BUTTON
+=========================================*/
+
+    a.cta {
+
+        width: 170px;
+        height: 46px;
+
+        font-size: 13px;
+
+        justify-content: center;
+        align-items: center;
+
+        gap: 10px;
+
+        margin-top: 18px;
+
+    }
+
+    a.cta i {
+
+        font-size: 24px;
+
+    }
+
+}
