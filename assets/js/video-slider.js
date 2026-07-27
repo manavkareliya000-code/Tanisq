@@ -753,25 +753,25 @@ cards.forEach((card, index) => {
         HOVER PAUSE
 ========================================== */
 
-cards.forEach(card => {
+// cards.forEach(card => {
 
-    card.addEventListener("mouseenter", () => {
+//     card.addEventListener("mouseenter", () => {
 
-        if (!card.classList.contains("active")) return;
+//         if (!card.classList.contains("active")) return;
 
-        activeVideo().pause();
+//         activeVideo().pause();
 
-    });
+//     });
 
-    card.addEventListener("mouseleave", () => {
+//     card.addEventListener("mouseleave", () => {
 
-        if (!card.classList.contains("active")) return;
+//         if (!card.classList.contains("active")) return;
 
-        activeVideo().play().catch(() => {});
+//         activeVideo().play().catch(() => {});
 
-    });
+//     });
 
-});
+// });
 
 
 /* ==========================================
