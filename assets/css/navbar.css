@@ -343,6 +343,12 @@ body {
 
 }
 
+.mobile.wp{
+    color: black;
+
+    text-decoration: none;
+}
+
 .sidebar-overlay {
 
     position: fixed;

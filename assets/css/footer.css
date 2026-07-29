@@ -4,41 +4,63 @@
 
 .footer-section {
     position: relative;
-    background: #300708;
+
     margin-top: 80px;
     margin-left: 20px;
     margin-right: 20px;
-    border-radius: 12px;
+    border-radius: 15px;
     color: #fff;
     overflow: hidden;
-    padding: 70px 0px 40px;
+    /* padding: 70px 0px 40px; */
 }
 
 
 /*==============================
         TOP & BOTTOM CURVE
 ==============================*/
+.footer-top {
+    background: #ffffff;
 
-.footer-top-curve {
-    position: absolute;
-    top: 0;
-    width: 10vw;
-    height: auto;
-    left: 45%;
-    right: 45%;
-    z-index: 5;
 }
 
-.footer-bottom-curve {
-    position: absolute;
-    bottom: 0;
-    width: 10vw;
-    height: auto;
-    left: 45%;
-    right: 45%;
-    z-index: 5;
-    transform: rotate(180deg);
+.footer-top-left {
+    background: #300708;
+    padding-bottom: 60px;
+    border-top-right-radius: 50px;
+    /* border-top-left-radius: 12px; */
 }
+
+.footer-top-right {
+    background: #300708;
+    border-top-left-radius: 50px;
+
+}
+
+.footer-bottom {
+    /* position: relative; */
+    background: #ffff;
+    z-index: -1;
+    margin-top: 10px;
+}
+
+.footer-bottom1 {
+    position: relative;
+    background: #ffff;
+    z-index: -1;
+    margin-top: -10px;
+}
+
+.footer-bottom-left {
+    background: #300708;
+    padding-bottom: 60px;
+    border-bottom-right-radius: 50px;
+}
+
+.footer-bottom-right {
+    background: #300708;
+    border-bottom-left-radius: 50px;
+}
+
 
 
 
@@ -46,7 +68,12 @@
         CONTAINER
 ==============================*/
 
-
+.footer-center {
+    z-index: 2;
+    margin-top: -10px;
+    background: #300708;
+    padding-left: 30px;
+}
 
 
 /*==============================
@@ -55,6 +82,7 @@
 
 .footer-logo {
     margin-bottom: 45px;
+    padding-top: 30px;
 }
 
 .footer-logo img {
@@ -67,6 +95,7 @@
 ==============================*/
 
 .footer-main {
+    z-index: 10;
     display: flex;
     align-items: flex-start;
 }
@@ -94,7 +123,7 @@
 ==============================*/
 
 .qr-box {
-    
+
     width: 100%;
     margin-bottom: 25px;
     display: flex;
@@ -315,26 +344,17 @@
 /*======================================
             BOTTOM
 ======================================*/
+.copyright {
+    padding: 10px 0px;
+    background: #300708;
+}
 
-.footer-bottom {
-
-    margin-top: 20px;
-
-    padding-top: 15px;
-
-    border-top: 1px solid #ffffff4d;
-
-    display: flex;
-
-    justify-content: space-between;
-
-    align-items: center;
-
-    gap: 30px;
-
-    flex-wrap: wrap;
+.footer-policy {
+    padding-bottom: 10px;
+    background: #300708;
 
 }
+
 
 /*======================================
             COPYRIGHT
@@ -388,9 +408,9 @@
 
 @media (max-width:1200px) {
 
-    .footer-section {
-        padding: 60px 0 35px;
-    }
+    /* .footer-section { */
+    /* padding: 60px 0 35px; */
+    /* } */
 
     .footer-logo {
         margin-bottom: 45px;
@@ -471,12 +491,18 @@
 
     .footer-bottom {
 
+
         flex-direction: column;
 
         text-align: center;
 
         gap: 18px;
 
+    }
+
+    .footer-bottom1 {
+
+        display: none;
     }
 
     .footer-policy {
@@ -495,12 +521,16 @@
 @media (max-width:768px) {
 
     .footer-section {
-        padding: 45px 0 25px;
+        padding: 0px;
+        border-top-left-radius: 12px;
     }
 
-    .footer-top-curve,
-    .footer-bottom-curve {
-        display: none;
+    .footer-top-left {
+        border-top-right-radius: 12px;
+    }
+
+    .footer-center {
+        padding-left: 20px;
     }
 
     .footer-logo {
@@ -537,6 +567,7 @@
     .footer-social {
 
         flex-wrap: wrap;
+
 
         gap: 12px;
 
@@ -593,11 +624,7 @@
 
 @media (max-width:576px) {
 
-    .footer-section {
 
-        padding: 40px 0 20px;
-
-    }
 
     .footer-links>.col-md-4 {
 
@@ -663,12 +690,15 @@
 
     }
 
-    .footer-bottom {
+    .copyright {
+        font-size: 10px;
+    }
 
-        margin-top: 30px;
-
-        padding-top: 20px;
+    .footer-policy a {
+        font-size: 8px;
 
     }
+
+
 
 }
